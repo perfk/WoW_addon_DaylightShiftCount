@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Daylight Shift Count (DaylightUI Plugin)
+## Notes: Shows on each druid form's stance button how many times your current mana lets you shift into it.
+## Author: Perfk
+## Version: @project-version@
+## X-License: MIT
+## X-Website: https://github.com/YOUR-GITHUB-NAME/DaylightShiftCount
+# X-Curse-Project-ID: (after creating the CurseForge project, put its ID here and make this line start with ##)
+## Category: DaylightUI Plugins
+## Group: DaylightShiftCount
+## Dependencies: DaylightUI
+## IconTexture: Interface\Icons\Ability_Druid_CatForm
+
+Core.lua

@@ -5,7 +5,7 @@
 ## Version: @project-version@
 ## X-License: MIT
 ## X-Website: https://github.com/perfk/DaylightShiftCount
-# X-Curse-Project-ID: (after creating the CurseForge project, put its ID here and make this line start with ##)
+## X-Curse-Project-ID: 1875184
 ## Category: DaylightUI Plugins
 ## Group: DaylightShiftCount
 ## Dependencies: DaylightUI
